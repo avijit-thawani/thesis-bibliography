@@ -1,0 +1,16 @@
+{
+  "window": "past month",
+  "proposedAt": "2026-12-05T13:26:55.399Z",
+  "papers": [
+    {
+      "id": "d1665870cc6e01e381dcefc1a9f0977c06de6036",
+      "link": "https://arxiv.org/abs/2611.11027",
+      "title": "MoTo: Mixture of Tokenizers Towards Fair Multilingual Language Modeling"
+    },
+    {
+      "id": "56d4bfc53bb2c26aec66634a908b3e81fcfdaab2",
+      "link": "https://arxiv.org/abs/2611.14459",
+      "title": "When does text encoding matter for language modeling?"
+    }
+  ]
+}
