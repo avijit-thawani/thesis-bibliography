@@ -10,3 +10,11 @@
 # Commit this file and the survey rebuilds itself. Lines starting with # are
 # ignored. Anything that could not be looked up is left here so you can fix it.
 
+# --- past month ---
+# MoTo: Mixture of Tokenizers Towards Fair Multilingual Language Modeling
+#   Colin A. Raffel (h=69) · 2026 · 0 citations · past month · cites 8 in your list
+https://arxiv.org/abs/2611.11027
+
+# When does text encoding matter for language modeling?
+#   Terra Blevins (h=17) · University of Washington · 2026 · 0 citations · past month · cites 5 in your list
+https://arxiv.org/abs/2611.14459
