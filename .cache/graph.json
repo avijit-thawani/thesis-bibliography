@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T13:26:53.728Z",
+  "updatedAt": "2026-12-06T13:36:00.370Z",
   "graph": {
     "5bec0de2e6614427acdbef2a5e9611a293a8c6d8": {
       "fetchedAt": "2026-11-29",
@@ -94165,8 +94165,9 @@
       "citesStrong": []
     },
     "2516b8d7f61da0fac219cf00f488a7d8d3d7d5c7": {
-      "fetchedAt": "2026-11-22",
+      "fetchedAt": "2026-12-06",
       "citedBy": [
+        "4c89be532e2616a69fddfce9a863676cb35459c8",
         "d5f2e5f75168b477414a2de40a09a558583896b3",
         "4d2bf13d6170514e8fcd670ef66430b7187a963b",
         "14e91324c08917f9ae4279f470a3c7148f469e60",
@@ -94178,6 +94179,7 @@
         "e988642219daef7d395cdcc892ad7f2c6438a7db",
         "07a07ad3ad19a71054c981aefb31a498240f6dca",
         "2ad4e30a03a5393f8a00351d4a407f5845007933",
+        "ccc131934e7a19dbf289fc90626c3a12ecffd795",
         "a137adee96b6c9013ffdd5a974df18a0c6540e63",
         "e2ef1804607582aa2144c9c5c71d4a537f7471e4",
         "e02a1d724295e2abc11073b7418feb807cdce4f1",
