@@ -1,0 +1,11 @@
+{
+  "window": "past month",
+  "proposedAt": "2026-12-09T17:59:31.321Z",
+  "papers": [
+    {
+      "id": "56d4bfc53bb2c26aec66634a908b3e81fcfdaab2",
+      "link": "https://arxiv.org/abs/2611.14459",
+      "title": "When does text encoding matter for language modeling?"
+    }
+  ]
+}
