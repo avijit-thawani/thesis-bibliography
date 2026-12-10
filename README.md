@@ -4,21 +4,11 @@
 
 A living survey grown from my thesis bibliography
 
-**183** in your list · **25** Recs · updated 2026-12-09
+**183** in your list · **25** Recs · updated 2026-12-10
 
 ## ✨ Recs
 
 <sub>Found by following the citation graph — a deterministic algorithm you can tune, not an LLM. Refreshed daily. Use the **Decide** column to accept or reject one.</sub>
-
-### New in the past month
-
-<sub>**[Review all 1 in one file →](https://github.com/avijit-thawani/thesis-bibliography/edit/recs/past-month/import/papers.txt)** Delete the lines you do not want, commit, then [merge #54](https://github.com/avijit-thawani/thesis-bibliography/pull/54).</sub>
-
-| # | Paper | Top authors | Affiliation | Details | Score | Decide |
-| ---: | --- | --- | --- | --- | ---: | --- |
-| 1 | [When does text encoding matter for language modeling?](https://www.semanticscholar.org/paper/56d4bfc53bb2c26aec66634a908b3e81fcfdaab2)<br><sub>Eugene Jang, Catherine Arnett, Terra Blevins</sub><br><sub>It is argued that text encoding should be a language-specific design decision, rather than a universal default, after it is found that while languages with information-dense characters significantly benefit from compressive encodings, languages whose characters carry less information individually are largely insensitive to encoding choice.</sub> | <sub>[Terra Blevins](https://www.semanticscholar.org/author/Terra-Blevins/3443287) (h=17)</sub><br><sub>[Eugene Jang](https://www.semanticscholar.org/author/Eugene-Jang/2101320851) (h=7)</sub> | <sub>University of Washington</sub> | <sub>2026</sub><br><sub>0 citations</sub><br><sub>**cites 5 in your list**</sub> | 20 | [add](https://github.com/avijit-thawani/thesis-bibliography/issues/new?labels=add-paper&title=Add%20paper%3A%20When%20does%20text%20encoding%20matter%20for%20language%20modeling%3F&body=https%3A%2F%2Farxiv.org%2Fabs%2F2611.14459) · [drop](https://github.com/avijit-thawani/thesis-bibliography/issues/new?labels=drop-paper&title=Drop%20paper%3A%20When%20does%20text%20encoding%20matter%20for%20language%20modeling%3F&body=56d4bfc53bb2c26aec66634a908b3e81fcfdaab2) |
-
-<sub>View all, sorted by [Score](views/recs-by-score.md) · [Year](views/recs-by-year.md) · [Cited by](views/recs-by-citations.md) · [Title](views/recs-by-title.md).</sub>
 
 ### New in the past year
 
@@ -36,7 +26,7 @@ A living survey grown from my thesis bibliography
 
 ### Most connected, any year
 
-<sub>**[Review all 14 in one file →](https://github.com/avijit-thawani/thesis-bibliography/edit/recs/most-connected/import/papers.txt)** Delete the lines you do not want, commit, then [merge #56](https://github.com/avijit-thawani/thesis-bibliography/pull/56).</sub>
+<sub>**[Review all 15 in one file →](https://github.com/avijit-thawani/thesis-bibliography/edit/recs/most-connected/import/papers.txt)** Delete the lines you do not want, commit, then [merge #56](https://github.com/avijit-thawani/thesis-bibliography/pull/56).</sub>
 
 | # | Paper | Top authors | Affiliation | Details | Score | Decide |
 | ---: | --- | --- | --- | --- | ---: | --- |
@@ -46,7 +36,7 @@ A living survey grown from my thesis bibliography
 | 4 | [We are IntechOpen, the world’s leading publisher of Open Access books Built by scientists, for scientists](https://www.semanticscholar.org/paper/bc2a12ee5cd80980d278ba535c5864217291e26d)<br><sub>K. Kita</sub><br><sub>A quick overview of the history and recent advances of the research of mining such relations between numerals and words found in text data is provided.</sub> | <sub>[K. Kita](https://www.semanticscholar.org/author/K-Kita/2138347) (h=13)</sub> | - | <sub>2022</sub><br><sub>4 citations</sub><br><sub>**cites 16 in your list**</sub> | 93 | [add](https://github.com/avijit-thawani/thesis-bibliography/issues/new?labels=add-paper&title=Add%20paper%3A%20We%20are%20IntechOpen%2C%20the%20world%E2%80%99s%20leading%20publisher%20of%20Open%20Access%20books%20Built%20by%20&body=https%3A%2F%2Fwww.semanticscholar.org%2Fpaper%2Fbc2a12ee5cd80980d278ba535c5864217291e26d) · [drop](https://github.com/avijit-thawani/thesis-bibliography/issues/new?labels=drop-paper&title=Drop%20paper%3A%20We%20are%20IntechOpen%2C%20the%20world%E2%80%99s%20leading%20publisher%20of%20Open%20Access%20books%20Built%20by&body=bc2a12ee5cd80980d278ba535c5864217291e26d) |
 | 5 | [Injecting the score of the first-stage retriever as text improves BERT-based re-rankers](https://www.semanticscholar.org/paper/1c1b9f56f904a4fc8e980c3ccb5aa92b342d856b)<br><sub>Arian Askari et al.</sub><br><sub>A novel approach for combining first-stage lexical retrieval models and Transformer-based re-rankers is proposed, which injects the relevance score of the lexical model as a token into the input of the cross-encoder re-ranker.</sub> | <sub>[G. Pasi](https://www.semanticscholar.org/author/G-Pasi/145645971) (h=45)</sub><br><sub>[S. Verberne](https://www.semanticscholar.org/author/S-Verberne/1702730) (h=37)</sub> | <sub>Leiden University</sub><br><sub>University of Milano-Bicocca</sub> | <sub>2024 · Discover Computing</sub><br><sub>12 citations</sub><br><sub>**cites 16 in your list**</sub> | 92 | [add](https://github.com/avijit-thawani/thesis-bibliography/issues/new?labels=add-paper&title=Add%20paper%3A%20Injecting%20the%20score%20of%20the%20first-stage%20retriever%20as%20text%20improves%20BERT-based%20re&body=https%3A%2F%2Fdoi.org%2F10.1007%2Fs10791-024-09435-8) · [drop](https://github.com/avijit-thawani/thesis-bibliography/issues/new?labels=drop-paper&title=Drop%20paper%3A%20Injecting%20the%20score%20of%20the%20first-stage%20retriever%20as%20text%20improves%20BERT-based%20r&body=1c1b9f56f904a4fc8e980c3ccb5aa92b342d856b) |
 
-<sub>… and 9 more. View all, sorted by [Score](views/recs-by-score.md) · [Year](views/recs-by-year.md) · [Cited by](views/recs-by-citations.md) · [Title](views/recs-by-title.md).</sub>
+<sub>… and 10 more. View all, sorted by [Score](views/recs-by-score.md) · [Year](views/recs-by-year.md) · [Cited by](views/recs-by-citations.md) · [Title](views/recs-by-title.md).</sub>
 
 ## Your list
 
