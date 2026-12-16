@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T21:22:04.700Z",
+  "updatedAt": "2026-12-16T00:32:17.514Z",
   "core": [
     {
       "id": "5bec0de2e6614427acdbef2a5e9611a293a8c6d8",
@@ -76,7 +76,7 @@
       "doi": null,
       "arxivId": "2303.17564",
       "pdf": null,
-      "citationCount": 1688,
+      "citationCount": 1691,
       "referenceCount": 138,
       "influentialCitationCount": 80,
       "source": "avi-thesis.bib: BloombergGPT: A Large Language Model for Finance",
@@ -191,9 +191,9 @@
       "doi": "10.18653/v1/D16-1264",
       "arxivId": "1606.05250",
       "pdf": "https://aclanthology.org/D16-1264.pdf",
-      "citationCount": 10434,
+      "citationCount": 10436,
       "referenceCount": 28,
-      "influentialCitationCount": 1920,
+      "influentialCitationCount": 1921,
       "source": "avi-thesis.bib: SQuAD: 100,000+ Questions for Machine Comprehension of Text",
       "addedAt": "2026-09-12",
       "score": 0
@@ -334,7 +334,7 @@
         },
         {
           "name": "Pierre Zweigenbaum",
-          "hIndex": 40,
+          "hIndex": 41,
           "authorId": "3232546"
         }
       ],
@@ -388,7 +388,7 @@
       "doi": "10.18653/v1/D19-1534",
       "arxivId": "1909.07940",
       "pdf": "https://www.aclweb.org/anthology/D19-1534.pdf",
-      "citationCount": 347,
+      "citationCount": 348,
       "referenceCount": 30,
       "influentialCitationCount": 38,
       "source": "avi-thesis.bib: Do NLP Models Know Numbers? Probing Numeracy in Embeddings",
@@ -704,9 +704,9 @@
       "doi": null,
       "arxivId": "2303.08774",
       "pdf": null,
-      "citationCount": 29200,
+      "citationCount": 29218,
       "referenceCount": 0,
-      "influentialCitationCount": 3443,
+      "influentialCitationCount": 3445,
       "source": "avi-thesis.bib: GPT-4 Technical Report",
       "addedAt": "2026-09-12",
       "score": 0
@@ -733,7 +733,7 @@
       "doi": "10.18653/v1/P18-1007",
       "arxivId": "1804.10959",
       "pdf": "https://www.aclweb.org/anthology/P18-1007.pdf",
-      "citationCount": 1514,
+      "citationCount": 1515,
       "referenceCount": 36,
       "influentialCitationCount": 169,
       "source": "avi-thesis.bib: Subword Regularization: Improving Neural Network Translation Models with Multiple Subword Candidates",
@@ -745,7 +745,7 @@
       "title": "Google's Neural Machine Translation System: Bridging the Gap between Human and Machine Translation",
       "authors": [
         "Yong-Hui Wu",
-        "M. Schuster",
+        "Mike Schuster",
         "Z. Chen",
         "Quoc V. Le",
         "Mohammad Norouzi",
@@ -800,7 +800,7 @@
       "doi": "10.48550/arXiv.1609.08144",
       "arxivId": "1609.08144",
       "pdf": null,
-      "citationCount": 7572,
+      "citationCount": 7574,
       "referenceCount": 54,
       "influentialCitationCount": 482,
       "source": "avi-thesis.bib: Google's neural machine translation system: Bridging the gap between human and machine translation",
@@ -931,7 +931,7 @@
       "pdf": "http://arxiv.org/pdf/2103.13136",
       "citationCount": 158,
       "referenceCount": 70,
-      "influentialCitationCount": 8,
+      "influentialCitationCount": 9,
       "source": "avi-thesis.bib: Representing Numbers in NLP: a Survey and a Vision",
       "addedAt": "2026-09-12",
       "score": 100
@@ -973,7 +973,7 @@
       "doi": "10.1162/tacl_a_00461",
       "arxivId": "2105.13626",
       "pdf": "https://doi.org/10.1162/tacl_a_00461",
-      "citationCount": 874,
+      "citationCount": 875,
       "referenceCount": 68,
       "influentialCitationCount": 112,
       "source": "avi-thesis.bib: ByT5: Towards a Token-Free Future with Pre-trained Byte-to-Byte Models",
@@ -1056,7 +1056,7 @@
       "doi": "10.1162/tacl_a_00560",
       "arxivId": "2106.00400",
       "pdf": "https://direct.mit.edu/tacl/article-pdf/doi/10.1162/tacl_a_00560/2102899/tacl_a_00560.pdf",
-      "citationCount": 19,
+      "citationCount": 20,
       "referenceCount": 61,
       "influentialCitationCount": 1,
       "source": "avi-thesis.bib: SHUOWEN-JIEZI: Linguistically informed tokenizers for Chinese language model pretraining",
@@ -1117,7 +1117,7 @@
         },
         {
           "name": "Elizabeth Salesky",
-          "hIndex": 26,
+          "hIndex": 27,
           "authorId": "3448427"
         }
       ],
@@ -1159,7 +1159,7 @@
         },
         {
           "name": "Elizabeth Salesky",
-          "hIndex": 26,
+          "hIndex": 27,
           "authorId": "3448427"
         }
       ],
@@ -1250,7 +1250,7 @@
       "doi": "10.48550/arXiv.1910.13267",
       "arxivId": "1910.13267",
       "pdf": "https://aclanthology.org/2020.acl-main.170.pdf",
-      "citationCount": 374,
+      "citationCount": 375,
       "referenceCount": 30,
       "influentialCitationCount": 67,
       "source": "avi-thesis.bib: BPE-Dropout: Simple and Effective Subword Regularization",
@@ -1408,7 +1408,7 @@
       "doi": "10.48550/arXiv.2305.13707",
       "arxivId": "2305.13707",
       "pdf": "http://arxiv.org/pdf/2305.13707",
-      "citationCount": 323,
+      "citationCount": 326,
       "referenceCount": 82,
       "influentialCitationCount": 26,
       "source": "avi-thesis.bib: Do All Languages Cost the Same? Tokenization in the Era of Commercial Language Models",
@@ -1482,7 +1482,7 @@
       "doi": "10.48550/arXiv.2207.04672",
       "arxivId": "2207.04672",
       "pdf": "http://arxiv.org/pdf/2207.04672",
-      "citationCount": 2276,
+      "citationCount": 2277,
       "referenceCount": 0,
       "influentialCitationCount": 198,
       "source": "avi-thesis.bib: No Language Left Behind: Scaling Human-Centered Machine Translation",
@@ -1597,7 +1597,7 @@
       "doi": null,
       "arxivId": "1606.08415",
       "pdf": null,
-      "citationCount": 8092,
+      "citationCount": 8107,
       "referenceCount": 30,
       "influentialCitationCount": 523,
       "source": "avi-thesis.bib: Gaussian Error Linear Units (GELUs)",
@@ -1644,7 +1644,7 @@
       "doi": null,
       "arxivId": "2302.13971",
       "pdf": null,
-      "citationCount": 23129,
+      "citationCount": 23137,
       "referenceCount": 81,
       "influentialCitationCount": 2336,
       "source": "avi-thesis.bib: LLaMA: Open and Efficient Foundation Language Models",
@@ -1697,9 +1697,9 @@
       "doi": "10.48550/arXiv.2310.06825",
       "arxivId": "2310.06825",
       "pdf": "https://arxiv.org/pdf/2310.06825",
-      "citationCount": 4363,
+      "citationCount": 4370,
       "referenceCount": 29,
-      "influentialCitationCount": 498,
+      "influentialCitationCount": 499,
       "source": "avi-thesis.bib: Mistral 7B",
       "addedAt": "2026-09-12",
       "score": 6.0606060606060606
@@ -1764,9 +1764,9 @@
       "doi": "10.48550/arXiv.2005.14165",
       "arxivId": "2005.14165",
       "pdf": "http://arxiv.org/pdf/2005.14165",
-      "citationCount": 68345,
+      "citationCount": 68389,
       "referenceCount": 146,
-      "influentialCitationCount": 5747,
+      "influentialCitationCount": 5746,
       "source": "avi-thesis.bib: Language Models are Few-Shot Learners",
       "addedAt": "2026-09-12",
       "score": 16.666666666666664
@@ -1867,7 +1867,7 @@
         "D. Bikel",
         "Lukas Blecher",
         "Cristian Canton Ferrer",
-        "Mo-Ya Chen",
+        "Moya Chen",
         "Guillem Cucurull",
         "David Esiobu",
         "Jude Fernandes",
@@ -1889,7 +1889,7 @@
         "Punit Singh Koura",
         "Marie-Anne Lachaux",
         "Thibaut Lavril",
-        "Jen-Ya Lee",
+        "Jenya Lee",
         "Diana Liskovich",
         "Yinghai Lu",
         "Yuning Mao",
@@ -1926,7 +1926,7 @@
       "topAuthors": [
         {
           "name": "Angela Fan",
-          "hIndex": 45,
+          "hIndex": 46,
           "authorId": "144270981"
         },
         {
@@ -1947,9 +1947,9 @@
       "doi": null,
       "arxivId": "2307.09288",
       "pdf": null,
-      "citationCount": 19460,
+      "citationCount": 19473,
       "referenceCount": 131,
-      "influentialCitationCount": 2393,
+      "influentialCitationCount": 2395,
       "source": "avi-thesis.bib: Llama 2: Open Foundation and Fine-Tuned Chat Models",
       "addedAt": "2026-09-12",
       "score": 10.606060606060606
@@ -2049,7 +2049,7 @@
       "topAuthors": [
         {
           "name": "Maja Popovic",
-          "hIndex": 26,
+          "hIndex": 27,
           "authorId": "2487502"
         }
       ],
@@ -2100,7 +2100,7 @@
       "doi": "10.18653/v1/P16-1162",
       "arxivId": "1508.07909",
       "pdf": "https://www.aclweb.org/anthology/P16-1162.pdf",
-      "citationCount": 9441,
+      "citationCount": 9445,
       "referenceCount": 40,
       "influentialCitationCount": 1118,
       "source": "avi-thesis.bib: Neural Machine Translation of Rare Words with Subword Units",
@@ -2132,7 +2132,7 @@
       "doi": "10.18653/v1/W18-6319",
       "arxivId": "1804.08771",
       "pdf": "https://www.aclweb.org/anthology/W18-6319.pdf",
-      "citationCount": 3928,
+      "citationCount": 3930,
       "referenceCount": 22,
       "influentialCitationCount": 428,
       "source": "avi-thesis.bib: A Call for Clarity in Reporting BLEU Scores",
@@ -2374,9 +2374,9 @@
       "doi": "10.1145/322234.322243",
       "arxivId": null,
       "pdf": "https://dl.acm.org/doi/pdf/10.1145/322234.322243",
-      "citationCount": 1153,
+      "citationCount": 1154,
       "referenceCount": 24,
-      "influentialCitationCount": 147,
+      "influentialCitationCount": 148,
       "source": "avi-thesis.bib: Alternation",
       "addedAt": "2026-09-12",
       "score": 0
@@ -2847,7 +2847,7 @@
       "topAuthors": [
         {
           "name": "E. Hovy",
-          "hIndex": 101,
+          "hIndex": 100,
           "authorId": "144547315"
         },
         {
@@ -3032,7 +3032,7 @@
       "doi": "10.18653/v1/N19-1246",
       "arxivId": "1903.00161",
       "pdf": "https://doi.org/10.18653/v1/n19-1246",
-      "citationCount": 1494,
+      "citationCount": 1495,
       "referenceCount": 54,
       "influentialCitationCount": 255,
       "source": "avi-thesis.bib: DROP: A Reading Comprehension Benchmark Requiring Discrete Reasoning Over Paragraphs",
@@ -3235,9 +3235,9 @@
       "doi": "10.48550/arXiv.1907.11692",
       "arxivId": "1907.11692",
       "pdf": "http://arxiv.org/pdf/1907.11692",
-      "citationCount": 33247,
+      "citationCount": 33259,
       "referenceCount": 68,
-      "influentialCitationCount": 6411,
+      "influentialCitationCount": 6413,
       "source": "avi-thesis.bib: RoBERTa: A Robustly Optimized BERT Pretraining Approach",
       "addedAt": "2026-09-12",
       "score": 13.636363636363635
@@ -3254,7 +3254,7 @@
       "topAuthors": [
         {
           "name": "J. Gratch",
-          "hIndex": 67,
+          "hIndex": 68,
           "authorId": "145438097"
         },
         {
@@ -3479,9 +3479,9 @@
       "doi": "10.18653/v1/N19-1423",
       "arxivId": "1810.04805",
       "pdf": "https://doi.org/10.18653/v1/n19-1423",
-      "citationCount": 127999,
+      "citationCount": 128030,
       "referenceCount": 63,
-      "influentialCitationCount": 23733,
+      "influentialCitationCount": 23734,
       "source": "avi-thesis.bib: BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
       "addedAt": "2026-09-12",
       "score": 10.606060606060606
@@ -3555,9 +3555,9 @@
       "doi": "10.3115/v1/D14-1162",
       "arxivId": null,
       "pdf": "https://doi.org/10.3115/v1/d14-1162",
-      "citationCount": 36241,
+      "citationCount": 36242,
       "referenceCount": 32,
-      "influentialCitationCount": 4146,
+      "influentialCitationCount": 4147,
       "source": "avi-thesis.bib: GloVe: Global Vectors for Word Representation",
       "addedAt": "2026-09-12",
       "score": 0
@@ -3598,7 +3598,7 @@
       "doi": "10.18653/v1/N18-1202",
       "arxivId": "1802.05365",
       "pdf": "https://www.aclweb.org/anthology/N18-1202.pdf",
-      "citationCount": 12599,
+      "citationCount": 12598,
       "referenceCount": 64,
       "influentialCitationCount": 1498,
       "source": "avi-thesis.bib: Deep Contextualized Word Representations",
@@ -3635,7 +3635,7 @@
       "doi": "10.48550/arXiv.1301.3781",
       "arxivId": "1301.3781",
       "pdf": null,
-      "citationCount": 36572,
+      "citationCount": 36574,
       "referenceCount": 36,
       "influentialCitationCount": 4671,
       "source": "avi-thesis.bib: Efficient estimation of word representations in vector space",
@@ -3766,7 +3766,7 @@
       "topAuthors": [
         {
           "name": "E. Hovy",
-          "hIndex": 101,
+          "hIndex": 100,
           "authorId": "144547315"
         },
         {
@@ -3882,14 +3882,14 @@
       ],
       "topAuthors": [
         {
+          "name": "S. Shieber",
+          "hIndex": 61,
+          "authorId": "1692491"
+        },
+        {
           "name": "Yonatan Belinkov",
           "hIndex": 60,
           "authorId": "2083259"
-        },
-        {
-          "name": "S. Shieber",
-          "hIndex": 60,
-          "authorId": "1692491"
         }
       ],
       "affiliations": [
@@ -3925,7 +3925,7 @@
       "topAuthors": [
         {
           "name": "A. Halevy",
-          "hIndex": 83,
+          "hIndex": 82,
           "authorId": "1770962"
         },
         {
@@ -3987,9 +3987,9 @@
       "doi": "10.18653/v1/W18-5446",
       "arxivId": "1804.07461",
       "pdf": "https://www.aclweb.org/anthology/W18-5446.pdf",
-      "citationCount": 9444,
+      "citationCount": 9448,
       "referenceCount": 77,
-      "influentialCitationCount": 1484,
+      "influentialCitationCount": 1485,
       "source": "avi-thesis.bib: GLUE: A Multi-Task Benchmark and Analysis Platform for Natural Language Understanding",
       "addedAt": "2026-09-12",
       "score": 6.0606060606060606
@@ -4023,9 +4023,9 @@
       "doi": "10.18653/v1/P18-2124",
       "arxivId": "1806.03822",
       "pdf": "https://www.aclweb.org/anthology/P18-2124.pdf",
-      "citationCount": 3693,
+      "citationCount": 3698,
       "referenceCount": 25,
-      "influentialCitationCount": 916,
+      "influentialCitationCount": 917,
       "source": "avi-thesis.bib: Know What You Don't Know: Unanswerable Questions for SQuAD",
       "addedAt": "2026-09-12",
       "score": 3.0303030303030303
@@ -4058,9 +4058,9 @@
       "doi": "10.48550/arXiv.1312.6114",
       "arxivId": "1312.6114",
       "pdf": "http://arxiv.org/pdf/1312.6114",
-      "citationCount": 18966,
+      "citationCount": 18961,
       "referenceCount": 26,
-      "influentialCitationCount": 3187,
+      "influentialCitationCount": 3186,
       "source": "avi-thesis.bib: Auto-encoding variational bayes",
       "addedAt": "2026-09-12",
       "score": 0
@@ -4107,12 +4107,12 @@
       "id": "ed6262b569c0a62c51d941228c54f34e563af022",
       "title": "Japanese and Korean voice search",
       "authors": [
-        "M. Schuster",
+        "Mike Schuster",
         "Kaisuke Nakajima"
       ],
       "topAuthors": [
         {
-          "name": "M. Schuster",
+          "name": "Mike Schuster",
           "hIndex": 22,
           "authorId": "144927151"
         },
@@ -4251,9 +4251,9 @@
       "doi": "10.48550/arXiv.2103.03874",
       "arxivId": "2103.03874",
       "pdf": "http://arxiv.org/pdf/2103.03874",
-      "citationCount": 7735,
+      "citationCount": 7763,
       "referenceCount": 70,
-      "influentialCitationCount": 1747,
+      "influentialCitationCount": 1755,
       "source": "avi-thesis.bib: Measuring Mathematical Problem Solving With the MATH Dataset",
       "addedAt": "2026-09-12",
       "score": 7.575757575757576
@@ -4327,7 +4327,7 @@
       "doi": "10.48550/arXiv.2103.07191",
       "arxivId": "2103.07191",
       "pdf": "http://arxiv.org/pdf/2103.07191",
-      "citationCount": 1486,
+      "citationCount": 1487,
       "referenceCount": 28,
       "influentialCitationCount": 298,
       "source": "avi-thesis.bib: Are NLP Models really able to Solve Simple Math Word Problems?",
@@ -4368,7 +4368,7 @@
       "doi": "10.48550/arXiv.2104.08696",
       "arxivId": "2104.08696",
       "pdf": "http://arxiv.org/pdf/2104.08696",
-      "citationCount": 835,
+      "citationCount": 838,
       "referenceCount": 38,
       "influentialCitationCount": 79,
       "source": "avi-thesis.bib: Knowledge neurons in pretrained transformers",
@@ -4408,7 +4408,7 @@
       "doi": "10.18653/v1/2021.emnlp-main.446",
       "arxivId": "2012.14913",
       "pdf": "https://aclanthology.org/2021.emnlp-main.446.pdf",
-      "citationCount": 1940,
+      "citationCount": 1946,
       "referenceCount": 28,
       "influentialCitationCount": 151,
       "source": "avi-thesis.bib: Transformer Feed-Forward Layers Are Key-Value Memories",
@@ -4495,7 +4495,7 @@
       "topAuthors": [
         {
           "name": "David Chiang",
-          "hIndex": 34,
+          "hIndex": 35,
           "authorId": "145287425"
         }
       ],
@@ -4695,7 +4695,7 @@
       "doi": "10.18653/v1/D18-2012",
       "arxivId": "1808.06226",
       "pdf": "https://www.aclweb.org/anthology/D18-2012.pdf",
-      "citationCount": 4566,
+      "citationCount": 4565,
       "referenceCount": 16,
       "influentialCitationCount": 287,
       "source": "avi-thesis.bib: SentencePiece: A simple and language independent subword tokenizer and detokenizer for Neural Text Processing",
@@ -4944,9 +4944,9 @@
       "doi": "10.1162/tacl_a_00051",
       "arxivId": "1607.04606",
       "pdf": "http://www.mitpressjournals.org/doi/pdf/10.1162/tacl_a_00051",
-      "citationCount": 11410,
+      "citationCount": 11414,
       "referenceCount": 53,
-      "influentialCitationCount": 1085,
+      "influentialCitationCount": 1086,
       "source": "avi-thesis.bib: Enriching word vectors with subword information",
       "addedAt": "2026-09-12",
       "score": 3.0303030303030303
@@ -5098,7 +5098,7 @@
       "doi": "10.1007/978-3-031-20059-5_1",
       "arxivId": "2204.09817",
       "pdf": "https://arxiv.org/pdf/2204.09817",
-      "citationCount": 650,
+      "citationCount": 652,
       "referenceCount": 92,
       "influentialCitationCount": 90,
       "source": "avi-thesis.bib: Making the most of text semantics to improve biomedical vision--language processing",
@@ -5285,7 +5285,7 @@
         },
         {
           "name": "O. Tafjord",
-          "hIndex": 40,
+          "hIndex": 38,
           "authorId": "3385516"
         }
       ],
@@ -5329,7 +5329,7 @@
       "doi": "10.1016/0010-0277(90)90003-3",
       "arxivId": null,
       "pdf": null,
-      "citationCount": 1091,
+      "citationCount": 1092,
       "referenceCount": 29,
       "influentialCitationCount": 141,
       "source": "avi-thesis.bib: Children's understanding of counting",
@@ -5699,7 +5699,7 @@
         },
         {
           "name": "Mor Geva",
-          "hIndex": 36,
+          "hIndex": 37,
           "authorId": "22245981"
         }
       ],
@@ -5789,7 +5789,7 @@
       "doi": "10.48550/arXiv.1904.01557",
       "arxivId": "1904.01557",
       "pdf": "http://arxiv.org/pdf/1904.01557",
-      "citationCount": 559,
+      "citationCount": 558,
       "referenceCount": 32,
       "influentialCitationCount": 57,
       "source": "avi-thesis.bib: Analysing Mathematical Reasoning Abilities of Neural Models",
@@ -5921,7 +5921,7 @@
         "Noam Shazeer",
         "N. Parmar",
         "J. Uszkoreit",
-        "L. Jones",
+        "Llion Jones",
         "Aidan N. Gomez",
         "L. Kaiser",
         "I. Polosukhin"
@@ -5950,9 +5950,9 @@
       "doi": "10.48550/arXiv.1706.03762",
       "arxivId": "1706.03762",
       "pdf": "https://arxiv.org/pdf/1706.03762",
-      "citationCount": 209070,
+      "citationCount": 209281,
       "referenceCount": 41,
-      "influentialCitationCount": 21906,
+      "influentialCitationCount": 21916,
       "source": "avi-thesis.bib: Attention is all you need",
       "addedAt": "2026-09-12",
       "score": 4.545454545454546
@@ -5966,8 +5966,8 @@
       "topAuthors": [
         {
           "name": "Nasa",
-          "hIndex": 17,
-          "authorId": "2260893767"
+          "hIndex": 31,
+          "authorId": "2072441051"
         }
       ],
       "affiliations": [],
@@ -6014,7 +6014,7 @@
       "doi": null,
       "arxivId": null,
       "pdf": null,
-      "citationCount": 15995,
+      "citationCount": 15997,
       "referenceCount": 73,
       "influentialCitationCount": 1431,
       "source": "avi-thesis.bib: Improving language understanding by generative pre-training",
@@ -6043,7 +6043,7 @@
       "doi": "10.5840/persforum19873112",
       "arxivId": null,
       "pdf": null,
-      "citationCount": 2507,
+      "citationCount": 2506,
       "referenceCount": 0,
       "influentialCitationCount": 83,
       "source": "avi-thesis.bib: Society of mind",
@@ -6103,7 +6103,7 @@
       "topAuthors": [
         {
           "name": "S. Dehaene",
-          "hIndex": 167,
+          "hIndex": 168,
           "authorId": "1787332"
         },
         {
@@ -6278,7 +6278,7 @@
       "doi": "10.48550/arXiv.1905.00537",
       "arxivId": "1905.00537",
       "pdf": null,
-      "citationCount": 3101,
+      "citationCount": 3102,
       "referenceCount": 87,
       "influentialCitationCount": 351,
       "source": "avi-thesis.bib: Superglue: A stickier benchmark for general-purpose language understanding systems",
@@ -6466,11 +6466,11 @@
       "id": "29e2ec607db8760106badf36fc3ed0d8450b1e41",
       "title": "[서평]「Algorithms on Strings, Trees, and Sequences」",
       "authors": [
-        "동균 김"
+        "동규 김"
       ],
       "topAuthors": [
         {
-          "name": "동균 김",
+          "name": "동규 김",
           "hIndex": 8,
           "authorId": "2493621558"
         }
@@ -6502,7 +6502,7 @@
       "topAuthors": [
         {
           "name": "S. Dehaene",
-          "hIndex": 167,
+          "hIndex": 168,
           "authorId": "1787332"
         },
         {
@@ -6579,7 +6579,7 @@
         },
         {
           "name": "A. Aho",
-          "hIndex": 55,
+          "hIndex": 54,
           "authorId": "1715952"
         }
       ],
@@ -6592,7 +6592,7 @@
       "doi": null,
       "arxivId": null,
       "pdf": null,
-      "citationCount": 2059,
+      "citationCount": 2060,
       "referenceCount": 0,
       "influentialCitationCount": 145,
       "source": "avi-thesis.bib: The Theory of Parsing, Translation and Compiling",
@@ -6776,11 +6776,11 @@
       "title": "Can ChatGPT improve investment decisions? From a portfolio management perspective",
       "authors": [
         "Hyungjin Ko",
-        "Jaewook Lee"
+        "Jae-Wook Lee"
       ],
       "topAuthors": [
         {
-          "name": "Jaewook Lee",
+          "name": "Jae-Wook Lee",
           "hIndex": 33,
           "authorId": "2108480175"
         },
@@ -6799,7 +6799,7 @@
       "doi": "10.1016/j.frl.2024.105433",
       "arxivId": null,
       "pdf": "https://doi.org/10.2139/ssrn.4390529",
-      "citationCount": 94,
+      "citationCount": 96,
       "referenceCount": 28,
       "influentialCitationCount": 2,
       "source": "avi-thesis.bib: Can ChatGPT improve investment decisions? From a portfolio management perspective",
@@ -6959,7 +6959,7 @@
         },
         {
           "name": "A. Dowker",
-          "hIndex": 34,
+          "hIndex": 35,
           "authorId": "4029060"
         }
       ],
@@ -7036,7 +7036,7 @@
       "doi": "10.2139/ssrn.4412788",
       "arxivId": "2304.07619",
       "pdf": "https://arxiv.org/pdf/2304.07619",
-      "citationCount": 487,
+      "citationCount": 488,
       "referenceCount": 78,
       "influentialCitationCount": 26,
       "source": "avi-thesis.bib: Can ChatGPT Forecast Stock Price Movements? Return Predictability and Large Language Models",
