@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T11:05:31.482Z",
+  "updatedAt": "2026-12-18T10:38:15.497Z",
   "graph": {
     "5bec0de2e6614427acdbef2a5e9611a293a8c6d8": {
       "fetchedAt": "2026-12-14",
@@ -34209,7 +34209,7 @@
       "citesStrong": []
     },
     "b8e6e8fd64d71f7c89b1aa9cf1fa073451f6d5e9": {
-      "fetchedAt": "2026-12-03",
+      "fetchedAt": "2026-12-18",
       "citedBy": [
         "a837a76e6b2a5a285d76ffdef4cab488ca365b65",
         "6bfa59d8667b809dccf1cdc0ac65b93be2f5c945",
@@ -82113,8 +82113,8 @@
       "fetchedAt": "2026-12-14"
     },
     "counts:a1066659ec1afee9dce586f6f49b7d44527827e1": {
-      "citationCount": 2121,
-      "fetchedAt": "2026-12-14"
+      "citationCount": 2120,
+      "fetchedAt": "2026-12-18"
     },
     "counts:2166fa493a8c6e40f7f8562d15712dd3c75f03df": {
       "citationCount": 335,
@@ -89746,7 +89746,7 @@
     },
     "counts:09c76da2361d46689825c4efc37ad862347ca577": {
       "citationCount": 752,
-      "fetchedAt": "2026-12-14"
+      "fetchedAt": "2026-12-18"
     },
     "counts:a434c9cb11768b61e9ac608d31a81b62c1ad474e": {
       "citationCount": 24,
@@ -89770,7 +89770,7 @@
     },
     "counts:b3e53b9c0e3a7a60e7a5295e9b08af74d6fb3dbf": {
       "citationCount": 649,
-      "fetchedAt": "2026-12-14"
+      "fetchedAt": "2026-12-18"
     },
     "counts:230c16805ff9129afd37c91ba1509d122ea7573b": {
       "citationCount": 469,
@@ -99033,8 +99033,9 @@
       "fetchedAt": "2026-12-14"
     },
     "a0968b29aa9d4d5aae6456d7c1dbbe62fbfa9b0d": {
-      "fetchedAt": "2026-12-03",
+      "fetchedAt": "2026-12-18",
       "citedBy": [
+        "0915461a5789a2d0a29695d7dd6565a6150fd90a",
         "ceba1bf1e88460263fdc7befac85db0bed7c3776",
         "81efa6428243b108597a06feb6591436e2145866",
         "11798da4778b539b73bd2db53c43234469972ce5",
@@ -99229,6 +99230,7 @@
         "c5035c174e9ff5ba1230bf849e17909dae06ca0b",
         "4889894822f28a5a2e291cf88407a43f9437a100",
         "129b987bc135db38a44995da420ca4146c6c2674",
+        "69d29272cd5d2d68ad93e5d233789a62e6723a56",
         "ff4386b886cd3067acc333b22ec05c67e045a766",
         "a4d41677c8dbba1dcfdb22045abb1e186286c53d",
         "b3a0881ed090c4772a1dcdc3a43c09ed056eaf63",
@@ -99260,6 +99262,7 @@
         "d20a8654b8d23e407e9411011c70075cc348aa6c",
         "16af9f0288fd72e585d6ffa0f1bc5dbf44ad3aeb",
         "95665e76bb94eecefca1ad0a19191208194e2006",
+        "894d955b907e663fd5d26f9f844df012b14e533e",
         "1071385b487a7f0c555cbc6a9dfb8bc3d48c41de",
         "1cb221b89803335da92b56dab79f30ebb03f103a",
         "c445545ca2433461ba6c81e69b8d4246f006bc30",
@@ -99302,11 +99305,11 @@
         "aac50520764fb63c9f6a750c19c9cc1d03890a39",
         "4edcf8a5c406fbadf5abfee8e5070769e55bae66",
         "f451a704d258d2fb00bcdf56efa3c8225dddd3cb",
-        "40a60a42a5da2461cb3da495992785b288a63d1f",
         "d00150c74bb83424429203b54f9dda6adc44ba5d",
         "2a8c8eabc564facab2f09bb904151ca06c84790e",
         "2bc9698a1de3361a7874a1f504951a66949a4594",
         "c75f3f2d199f115730a0ce2addcd38f7691e5b9b",
+        "40a60a42a5da2461cb3da495992785b288a63d1f",
         "d555763a1fc31176ee7778ce09cc218e2be0bd3b",
         "37b36e6304e393d6683f181c89d52d859b9b23fd",
         "7dbaae790ab7bcddc12fdefb06c13f2fde3b8d38",
@@ -99314,7 +99317,7 @@
         "f6506059603600525568131f0d7de857edb2c9a3",
         "cd181e1ba32f6c3cb6b90e92a9e43ee82c985f3c",
         "c45dd0497ca3e929b48f3255855be2bb1fada469",
-        "1e3f69f7ec9f0f9e129a79f8c65cc4b61aaddfb6",
+        "18b4a63bf491a32f1f3e35a4012e6aa65ae3c417",
         "7ffeeb425da948ac0df4bb27f7ac889f3400dfe1",
         "2a185e75dfb59cf70d40b053c53413c4108ec306",
         "4325f5429e3fa694d9d4b1af9d57915358e56f08",
@@ -99336,6 +99339,7 @@
         "ebd0a02fa882750d740397bd40e00615960fff57",
         "fcd155332ace1a36239b635262f30fb1716a17d9",
         "83be37536f044f1ce74af491a8a48ab5c63f0e21",
+        "ee05093ec4f5466bca156c3ef726ffd7814c4c24",
         "6bec4fb9b2a892cdec339c751659b830e5d8a834",
         "1b6e9b3413ea29dfd8699bad7eeebc7ac8281777",
         "784f7699831e27fd324e2007ed7c838ef29dfff6",
@@ -99369,7 +99373,6 @@
         "2c93ec5d73aabbe5883f397bad86ec7b7300b2a1",
         "7096ae39138d7a9d64c4a182f7098d210da21969",
         "db18707579c35e7171f0c6d33af67faefa1f2ab2",
-        "69d29272cd5d2d68ad93e5d233789a62e6723a56",
         "16e5d579392b46b7fb159c59de8e80458c094013",
         "f32ff3e155d6a1373bb7ca19ab85b7070bee53cf",
         "bb560927836874fcf92112f6fb73b682d4078d40",
@@ -99535,7 +99538,7 @@
         "2a8c8eabc564facab2f09bb904151ca06c84790e",
         "7dbaae790ab7bcddc12fdefb06c13f2fde3b8d38",
         "f6506059603600525568131f0d7de857edb2c9a3",
-        "1e3f69f7ec9f0f9e129a79f8c65cc4b61aaddfb6",
+        "18b4a63bf491a32f1f3e35a4012e6aa65ae3c417",
         "88d0c6021309d7f5bc0c64a49d96c75ed1e23265",
         "4e07712b7b707ec3fa20a7de8700c24dee02d658",
         "94acd0de12e79bea421662e96245e9b92eff63da",
@@ -99578,19 +99581,19 @@
     },
     "counts:9084f0441eff2334a04f41fe3cc845bc675de8a3": {
       "citationCount": 41,
-      "fetchedAt": "2026-12-03"
+      "fetchedAt": "2026-12-18"
     },
     "counts:0b26fa1b848ed808a0511db34bce2426888f0b68": {
-      "citationCount": 415,
-      "fetchedAt": "2026-12-03"
+      "citationCount": 416,
+      "fetchedAt": "2026-12-18"
     },
     "counts:a7e084fe51a40eeaaf79bf0b78e837d5bc4a8e10": {
-      "citationCount": 1329,
-      "fetchedAt": "2026-12-03"
+      "citationCount": 1331,
+      "fetchedAt": "2026-12-18"
     },
     "counts:bc5a3d71a8c2e80299f6b4b0bff80e44c50a76de": {
-      "citationCount": 116,
-      "fetchedAt": "2026-12-03"
+      "citationCount": 117,
+      "fetchedAt": "2026-12-18"
     },
     "counts:2d8c1ae49832fdbd835f829c11fbf457982ac960": {
       "citationCount": 404,
