@@ -10,3 +10,7 @@
 # Commit this file and the survey rebuilds itself. Lines starting with # are
 # ignored. Anything that could not be looked up is left here so you can fix it.
 
+# --- past month ---
+# True Friends: Cross-Lingual Alignment for Similar Words in Subword, Character-Based and PIXEL Models
+#   Jenny Kunz (h=3) · Linköping University · 2026 · 0 citations · past month · cites 5 in your list
+https://arxiv.org/abs/2612.19027
