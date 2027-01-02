@@ -1,0 +1,21 @@
+{
+  "window": "past month",
+  "proposedAt": "2027-01-02T11:39:05.938Z",
+  "papers": [
+    {
+      "id": "e76fe2829593da36848a9daa77cf5ba3080b757e",
+      "link": "https://arxiv.org/abs/2612.26601",
+      "title": "Implicit Neural Tokenizers"
+    },
+    {
+      "id": "111faa60e6386ee8286782be066191b062aaa862",
+      "link": "https://arxiv.org/abs/2612.19027",
+      "title": "True Friends: Cross-Lingual Alignment for Similar Words in Subword, Character-Based and PIXEL Models"
+    },
+    {
+      "id": "638e6e81d45ff074d1910cf6e25c3698cd334962",
+      "link": "https://arxiv.org/abs/2612.31336",
+      "title": "Design Debt in Neural Retrieval: Encoders Should Read Like BM25"
+    }
+  ]
+}
