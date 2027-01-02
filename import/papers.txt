@@ -10,3 +10,15 @@
 # Commit this file and the survey rebuilds itself. Lines starting with # are
 # ignored. Anything that could not be looked up is left here so you can fix it.
 
+# --- past month ---
+# Implicit Neural Tokenizers
+#   A. Korhonen (h=60) · Bar Ilan University · 2026 · 0 citations · past month · cites 8 in your list
+https://arxiv.org/abs/2612.26601
+
+# True Friends: Cross-Lingual Alignment for Similar Words in Subword, Character-Based and PIXEL Models
+#   Jenny Kunz (h=3) · 2026 · 1 citations · past month · cites 4 in your list
+https://arxiv.org/abs/2612.19027
+
+# Design Debt in Neural Retrieval: Encoders Should Read Like BM25
+#   Thibault Formal (h=16) · 2026 · 0 citations · past month · cites 7 in your list
+https://arxiv.org/abs/2612.31336
